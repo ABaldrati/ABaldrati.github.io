@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-One paper about [multi-image VLLMs](https://arxiv.org/abs/2601.07812) accepted at ACL26 (Findings).
+Our paper on [multi-image VLLMs](https://aclanthology.org/2026.findings-acl.366/) is accepted at ACL 2026 (Findings).

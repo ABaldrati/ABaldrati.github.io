@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Two papers about [prompt learning](https://arxiv.org/abs/2307.14063) and [hateful meme classification](https://arxiv.org/abs/2310.08368) accepted at the [CLVL workshop](https://iccv-clvl.github.io/2023/) at ICCV 2023.
+Our two papers on [prompt learning](https://arxiv.org/abs/2307.14063) and [hateful meme classification](https://arxiv.org/abs/2310.08368) are accepted at the [CLVL workshop](https://iccv-clvl.github.io/2023/) (ICCV 2023).

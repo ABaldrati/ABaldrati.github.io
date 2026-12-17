@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-One paper about [efficient VLLMs](https://arxiv.org/abs/2603.23495) accepted at CVPR 2026.
+Our paper on [efficient VLLMs](https://arxiv.org/abs/2603.23495) is accepted at CVPR 2026.

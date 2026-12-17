@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-One paper about [virtual try-on](https://arxiv.org/abs/2305.13501) accepted at ACM Multimedia 2023.
+Our paper on [virtual try-on](https://arxiv.org/abs/2305.13501) is accepted at ACM Multimedia 2023.

@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-We released the [extended version](https://arxiv.org/abs/2405.02951) of our [ICCV2023](https://arxiv.org/abs/2303.15247) paper on composed image retrieval.
+We release the [extended version](https://arxiv.org/abs/2405.02951) of our [ICCV 2023](https://arxiv.org/abs/2303.15247) paper on composed image retrieval.

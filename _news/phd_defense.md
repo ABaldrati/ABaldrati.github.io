@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Successfully defended my PhD thesis at [University of Pisa](https://www.unipi.it/index.php/english).
+I successfully defend my PhD thesis at the [University of Pisa](https://www.unipi.it/index.php/english).

@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-The [extended version](https://arxiv.org/abs/2405.02951) of our [ICCV2023](https://arxiv.org/abs/2303.15247) paper on composed image retrieval has been accepted at TPAMI.
+The [extended version](https://arxiv.org/abs/2405.02951) of our [ICCV 2023](https://arxiv.org/abs/2303.15247) paper on composed image retrieval is accepted by TPAMI.

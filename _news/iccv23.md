@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Two papers accepted at ICCV 2023: one about [composed image retrieval](https://arxiv.org/abs/2303.15247) and the other one about [multimodal fashion image editing](https://arxiv.org/abs/2304.02051)
+Our two papers on [composed image retrieval](https://arxiv.org/abs/2303.15247) and [multimodal fashion image editing](https://arxiv.org/abs/2304.02051) are accepted at ICCV 2023.
